@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block title %}Students | Campus Insight{% endblock %}
+{% block page_heading %}Student Dataset{% endblock %}
+
+{% block content %}
+
+<div class="d-flex flex-wrap justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-2">
+        Student Records
+        <span class="badge bg-primary rounded-pill">{{ total_students }}</span>
+    </h4>
+
+    <div class="d-flex gap-2 flex-wrap">
+        <a href="{{ url_for('upload') }}" class="btn btn-outline-primary">
+            <i class="bi bi-cloud-upload-fill"></i> Upload Dataset
+        </a>
+        <a href="{{ url_for('export_students') }}" class="btn btn-outline-success">
+            <i class="bi bi-download"></i> Export CSV
+        </a>
+    </div>
+</div>
+
+<div class="d-flex flex-wrap justify-content-end align-items-center mb-3">
+    <!-- Search box -->
+    <div class="input-group search-box">
+        <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+        <input type="text" id="studentSearch" class="form-control"
+               placeholder="Search by name, ID, department...">
+    </div>
+</div>
+
+<div class="card border-0 shadow-sm">
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0" id="studentTable">
+                <thead class="table-light">
+                    <tr>
+                        <th data-type="text" class="sortable">Student ID <i class="bi bi-arrow-down-up"></i></th>
+                        <th data-type="text" class="sortable">Name <i class="bi bi-arrow-down-up"></i></th>
+                        <th data-type="text" class="sortable">Gender <i class="bi bi-arrow-down-up"></i></th>
+                        <th data-type="text" class="sortable">Department <i class="bi bi-arrow-down-up"></i></th>
+                        <th data-type="num" class="sortable">Attendance <i class="bi bi-arrow-down-up"></i></th>
+                        <th data-type="num" class="sortable">Marks <i class="bi bi-arrow-down-up"></i></th>
+                        <th data-type="num" class="sortable">Assignment <i class="bi bi-arrow-down-up"></i></th>
+                        <th data-type="num" class="sortable">Engagement <i class="bi bi-arrow-down-up"></i></th>
+                        <th data-type="text" class="sortable">Risk Level <i class="bi bi-arrow-down-up"></i></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for s in students %}
+                    <tr>
+                        <td><a href="{{ url_for('student_detail', student_id=s.Student_ID) }}" class="fw-semibold text-decoration-none">{{ s.Student_ID }}</a></td>
+                        <td>{{ s.Name }}</td>
+                        <td>{{ s.Gender }}</td>
+                        <td>{{ s.Department }}</td>
+                        <td>{{ s.Attendance }}</td>
+                        <td>{{ s.Internal_Marks }}</td>
+                        <td>{{ s.Assignment_Score }}</td>
+                        <td>{{ s.Engagement_Score }}</td>
+                        <td>
+                            {% if s.Risk_Level == 'High' %}
+                                <span class="badge bg-danger">High</span>
+                            {% elif s.Risk_Level == 'Medium' %}
+                                <span class="badge bg-warning text-dark">Medium</span>
+                            {% else %}
+                                <span class="badge bg-success">Low</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card-footer bg-white d-flex flex-wrap justify-content-between align-items-center">
+        <span class="text-muted small" id="paginationInfo">Showing 0-0 of 0</span>
+        <nav>
+            <ul class="pagination pagination-sm mb-0" id="paginationControls"></ul>
+        </nav>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/students.js') }}"></script>
+{% endblock %}

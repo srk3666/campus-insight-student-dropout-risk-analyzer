@@ -1,0 +1,301 @@
+Student_ID,Name,Gender,Department,Attendance,Internal_Marks,Assignment_Score,Engagement_Score,Risk_Level
+STU1000,Student_1,Male,Mathematics,68.3,79.6,71.0,93.8,Medium
+STU1001,Student_2,Female,Commerce,79.5,72.2,62.2,97.9,Low
+STU1002,Student_3,Female,Mechanical,82.8,59.1,67.3,60.5,Low
+STU1003,Student_4,Female,Commerce,100.0,68.5,73.4,10.6,Medium
+STU1004,Student_5,Male,Mathematics,82.5,73.1,73.3,77.7,Low
+STU1005,Student_6,Male,Electronics,80.7,45.9,85.9,14.1,Medium
+STU1006,Student_7,Male,Commerce,100.0,49.1,98.9,89.5,Low
+STU1007,Student_8,Female,Electronics,86.4,53.3,61.7,81.7,Low
+STU1008,Student_9,Female,Mechanical,69.0,,99.5,95.5,Medium
+STU1009,Student_10,Female,Computer Science,,73.3,83.8,65.2,Low
+STU1010,Student_11,Male,Mechanical,67.6,43.7,63.4,52.8,Medium
+STU1011,Student_12,Female,Commerce,68.9,77.5,89.0,51.0,Medium
+STU1012,Student_13,Female,Electronics,66.1,48.4,92.0,49.1,Medium
+STU1013,Student_14,Male,Electronics,64.9,63.5,57.6,79.6,Medium
+STU1014,Student_15,Male,Mathematics,82.7,58.0,92.7,74.2,Low
+STU1015,Student_16,Male,Electronics,74.4,,82.2,62.4,Medium
+STU1016,Student_17,Male,Mathematics,30.0,54.6,100.0,45.6,Medium
+STU1017,Student_18,Male,Computer Science,,61.0,58.2,100.0,Medium
+STU1018,Student_19,Male,Commerce,70.7,53.8,59.3,78.2,Medium
+STU1019,Student_20,Male,Mathematics,90.5,30.8,,28.0,Medium
+STU1020,Student_21,Female,Computer Science,70.1,85.6,74.1,49.7,Medium
+STU1021,Student_22,Male,Electronics,100.0,56.6,71.0,78.6,Low
+STU1022,Student_23,Male,Electronics,97.6,40.7,56.0,44.0,Medium
+STU1023,Student_24,Male,Computer Science,72.5,84.2,63.7,67.0,Medium
+STU1024,Student_25,Male,Electronics,94.1,66.1,44.0,79.0,Medium
+STU1025,Student_26,Female,Computer Science,85.4,33.4,84.2,0.0,Medium
+STU1026,Student_27,Male,Mathematics,81.3,36.2,57.2,57.8,Medium
+STU1027,Student_28,Male,Mathematics,89.2,51.0,100.0,58.6,Low
+STU1028,Student_29,Female,Computer Science,78.8,60.4,62.2,51.8,Low
+STU1029,Student_30,Male,Mathematics,81.4,66.2,52.8,66.0,Medium
+STU1030,Student_31,Female,Mathematics,89.5,72.1,58.4,,Medium
+STU1031,Student_32,Male,Mathematics,100.0,64.7,42.4,62.8,Medium
+STU1032,Student_33,Male,Mechanical,81.5,79.2,72.7,52.5,Low
+STU1033,Student_34,Female,Commerce,71.6,57.3,58.3,72.7,Medium
+STU1034,Student_35,Female,Electronics,49.6,41.3,83.1,61.0,Medium
+STU1035,Student_36,Female,Mechanical,100.0,54.9,60.6,55.4,Low
+STU1036,Student_37,Male,Mathematics,74.3,53.8,87.2,33.8,Medium
+STU1037,Student_38,Male,Computer Science,85.5,8.6,77.1,28.7,Medium
+STU1038,Student_39,Female,Mathematics,100.0,44.9,65.5,33.4,Medium
+STU1039,Student_40,Male,Commerce,81.2,60.7,,65.6,Low
+STU1040,Student_41,Male,Mathematics,75.3,47.4,80.2,58.4,Low
+STU1041,Student_42,Male,Computer Science,97.9,43.4,100.0,30.4,Medium
+STU1042,Student_43,Male,Commerce,84.5,71.4,58.4,72.9,Medium
+STU1043,Student_44,Female,Mathematics,86.2,38.5,66.2,87.5,Medium
+STU1044,Student_45,Male,Commerce,56.7,67.8,90.1,48.0,Medium
+STU1045,Student_46,Female,Electronics,94.9,31.0,40.3,25.2,High
+STU1046,Student_47,Male,Electronics,83.3,100.0,86.1,45.8,Medium
+STU1047,Student_48,Male,Mathematics,58.8,51.1,72.0,77.1,Medium
+STU1048,Student_49,Male,Commerce,84.8,49.2,50.8,71.0,Medium
+STU1049,Student_50,Male,Computer Science,49.1,75.6,43.2,41.6,High
+STU1050,Student_51,Female,Mathematics,100.0,47.5,54.2,,Medium
+STU1051,Student_52,Female,Electronics,62.6,81.2,28.4,87.0,Medium
+STU1052,Student_53,Female,Electronics,100.0,61.7,57.2,45.3,Medium
+STU1053,Student_54,Female,Mathematics,66.6,52.9,75.0,45.1,Medium
+STU1054,Student_55,Female,Commerce,85.8,50.9,57.4,48.1,Medium
+STU1055,Student_56,Female,Electronics,65.2,76.7,87.2,49.9,Medium
+STU1056,Student_57,Male,Commerce,92.0,59.1,91.6,79.0,Low
+STU1057,Student_58,Male,Electronics,74.7,,85.4,68.5,Medium
+STU1058,Student_59,Male,Electronics,84.5,64.7,68.7,77.5,Low
+STU1059,Student_60,Male,Mechanical,78.2,57.4,27.8,73.5,Medium
+STU1060,Student_61,Male,Electronics,58.9,64.4,53.7,94.3,Medium
+STU1061,Student_62,Male,Computer Science,85.1,52.9,62.7,38.8,Medium
+STU1062,Student_63,Female,Mathematics,71.0,54.1,50.7,67.6,Medium
+STU1063,Student_64,Male,Mathematics,92.6,34.9,62.8,16.5,Medium
+STU1064,Student_65,Male,Commerce,74.7,60.4,90.8,33.7,Medium
+STU1065,Student_66,Male,Electronics,76.9,24.0,38.7,58.5,Medium
+STU1066,Student_67,Male,Computer Science,100.0,60.1,94.0,68.4,Low
+STU1067,Student_68,Female,Commerce,100.0,49.9,79.2,58.0,Low
+STU1068,Student_69,Male,Mechanical,89.0,61.7,69.3,48.7,Medium
+STU1069,Student_70,Female,Commerce,74.0,36.1,53.6,52.2,High
+STU1070,Student_71,Female,Commerce,72.8,16.9,51.0,87.4,High
+STU1071,Student_72,Male,Electronics,66.5,48.7,39.0,52.3,Medium
+STU1072,Student_73,Male,Mechanical,69.2,36.2,92.5,95.0,Medium
+STU1073,Student_74,Female,Commerce,74.2,22.9,89.6,75.9,Medium
+STU1074,Student_75,Female,Computer Science,100.0,68.8,42.5,69.2,Medium
+STU1075,Student_76,Female,Computer Science,75.2,83.8,56.2,36.1,Medium
+STU1076,Student_77,Female,Mathematics,60.8,40.7,71.9,78.7,Medium
+STU1077,Student_78,Male,Mechanical,78.6,53.6,60.2,50.1,Low
+STU1078,Student_79,Male,Mechanical,80.5,49.5,34.3,36.1,Medium
+STU1079,Student_80,Male,Mathematics,78.5,43.1,54.5,70.3,Medium
+STU1080,Student_81,Female,Commerce,89.2,66.9,96.2,32.2,Medium
+STU1081,Student_82,Female,Mechanical,79.0,73.2,55.6,44.8,Medium
+STU1082,Student_83,Male,Computer Science,88.8,,62.4,59.8,Low
+STU1083,Student_84,Male,Computer Science,67.1,55.8,46.7,100.0,Medium
+STU1084,Student_85,Male,Electronics,100.0,78.1,74.4,46.3,Medium
+STU1085,Student_86,Male,Mechanical,81.5,67.4,66.8,50.8,Low
+STU1086,Student_87,Female,Commerce,83.6,70.1,53.1,74.6,Medium
+STU1087,Student_88,Female,Mathematics,67.0,79.6,44.1,35.2,High
+STU1088,Student_89,Female,Mathematics,84.6,79.4,87.5,68.9,Low
+STU1089,Student_90,Male,Commerce,87.1,73.5,39.3,84.1,Medium
+STU1090,Student_91,Male,Electronics,61.6,57.6,73.1,53.9,Medium
+STU1091,Student_92,Female,Mathematics,54.8,48.1,30.5,80.5,Medium
+STU1092,Student_93,Female,Mechanical,82.1,56.9,76.3,65.8,Low
+STU1093,Student_94,Female,Electronics,71.2,45.4,80.5,45.4,Medium
+STU1094,Student_95,Female,Mechanical,81.6,19.9,,56.0,Medium
+STU1095,Student_96,Male,Computer Science,59.9,50.0,62.4,52.4,Medium
+STU1096,Student_97,Male,Electronics,56.2,61.4,90.3,58.2,Medium
+STU1097,Student_98,Male,Mathematics,80.9,44.4,100.0,63.1,Low
+STU1098,Student_99,Male,Electronics,73.1,51.5,59.9,71.8,Medium
+STU1099,Student_100,Male,Electronics,48.5,52.2,57.8,70.2,Medium
+STU1100,Student_101,Male,Electronics,96.8,79.4,,11.4,Medium
+STU1101,Student_102,Female,Electronics,59.7,48.5,57.4,58.1,Medium
+STU1102,Student_103,Male,Mechanical,100.0,79.4,55.0,29.8,Medium
+STU1103,Student_104,Male,Computer Science,69.3,6.2,56.4,54.5,High
+STU1104,Student_105,Female,Commerce,83.6,79.3,92.5,57.5,Low
+STU1105,Student_106,Male,Electronics,100.0,78.4,77.4,79.5,Low
+STU1106,Student_107,Male,Mathematics,98.7,71.2,57.3,59.4,Medium
+STU1107,Student_108,Female,Electronics,100.0,18.8,25.7,65.2,Medium
+STU1108,Student_109,Male,Mathematics,56.7,73.3,40.3,75.9,Medium
+STU1109,Student_110,Male,Mechanical,62.1,54.1,73.1,84.6,Medium
+STU1110,Student_111,Male,Mathematics,81.2,9.5,31.1,57.5,Medium
+STU1111,Student_112,Male,Commerce,89.8,78.4,69.7,61.9,Low
+STU1112,Student_113,Female,Computer Science,77.8,81.0,48.0,60.2,Medium
+STU1113,Student_114,Female,Mathematics,55.1,20.7,66.5,49.1,High
+STU1114,Student_115,Female,Mathematics,,58.2,66.0,44.6,Medium
+STU1115,Student_116,Female,Computer Science,75.3,80.0,66.9,14.6,Medium
+STU1116,Student_117,Female,Commerce,75.1,77.1,58.7,38.5,Medium
+STU1117,Student_118,Male,Electronics,46.1,70.0,58.2,24.4,High
+STU1118,Student_119,Female,Mathematics,89.2,7.3,53.5,85.1,Medium
+STU1119,Student_120,Male,Computer Science,80.0,,72.7,,Low
+STU1120,Student_121,Female,Mechanical,100.0,51.1,77.9,57.5,Low
+STU1121,Student_122,Female,Computer Science,77.0,72.9,45.5,45.7,Medium
+STU1122,Student_123,Male,Mechanical,85.9,59.6,64.2,60.6,Low
+STU1123,Student_124,Male,Commerce,89.6,54.6,68.1,43.0,Medium
+STU1124,Student_125,Male,Electronics,53.6,66.5,67.9,63.5,Medium
+STU1125,Student_126,Male,Computer Science,100.0,51.9,67.7,64.9,Low
+STU1126,Student_127,Female,Mathematics,72.0,54.6,58.6,42.8,High
+STU1127,Student_128,Female,Commerce,84.9,,69.5,42.4,Medium
+STU1128,Student_129,Male,Computer Science,87.0,26.1,74.9,,Medium
+STU1129,Student_130,Male,Mathematics,66.6,65.2,67.3,58.9,Medium
+STU1130,Student_131,Male,Computer Science,100.0,40.5,73.1,44.4,Medium
+STU1131,Student_132,Male,Mechanical,81.7,51.4,80.8,52.6,Low
+STU1132,Student_133,Male,Computer Science,75.0,60.2,35.4,39.8,Medium
+STU1133,Student_134,Male,Computer Science,79.9,,80.1,58.7,Low
+STU1134,Student_135,Female,Computer Science,88.7,21.5,70.5,76.6,Medium
+STU1135,Student_136,Male,Commerce,78.2,49.6,47.2,59.4,Medium
+STU1136,Student_137,Male,Computer Science,90.3,63.2,77.8,100.0,Low
+STU1137,Student_138,Female,Mathematics,54.4,68.4,58.6,68.4,Medium
+STU1138,Student_139,Male,Mechanical,67.5,26.4,60.8,64.6,Medium
+STU1139,Student_140,Female,Mechanical,48.1,66.5,56.9,41.8,High
+STU1140,Student_141,Female,Computer Science,100.0,50.6,69.8,55.2,Low
+STU1141,Student_142,Male,Commerce,100.0,39.1,52.4,44.4,High
+STU1142,Student_143,Male,Commerce,86.8,43.3,79.4,16.7,Medium
+STU1143,Student_144,Male,Mathematics,63.8,69.4,62.8,79.5,Medium
+STU1144,Student_145,Male,Computer Science,100.0,59.9,59.2,49.8,Medium
+STU1145,Student_146,Male,Mechanical,,55.9,77.0,44.8,Medium
+STU1146,Student_147,Female,Commerce,75.0,59.4,59.9,64.2,Medium
+STU1147,Student_148,Male,Computer Science,80.2,71.7,80.2,70.2,Low
+STU1148,Student_149,Male,Commerce,84.3,53.3,80.7,53.6,Low
+STU1149,Student_150,Male,Commerce,87.0,56.0,43.6,59.9,Medium
+STU1150,Student_151,Female,Mechanical,87.6,75.5,82.7,74.9,Low
+STU1151,Student_152,Male,Electronics,76.0,49.0,41.6,52.8,Medium
+STU1152,Student_153,Male,Mathematics,87.4,66.1,,66.0,Low
+STU1153,Student_154,Male,Mathematics,75.4,45.9,97.5,26.8,Medium
+STU1154,Student_155,Female,Mechanical,86.1,47.5,79.0,35.2,Medium
+STU1155,Student_156,Male,Commerce,85.0,53.1,30.5,72.1,Medium
+STU1156,Student_157,Female,Computer Science,88.7,64.3,82.0,34.1,Medium
+STU1157,Student_158,Female,Commerce,86.9,76.5,100.0,64.7,Low
+STU1158,Student_159,Male,Mechanical,71.8,56.7,60.2,57.1,Medium
+STU1159,Student_160,Female,Mathematics,84.4,28.0,64.4,52.7,Medium
+STU1160,Student_161,Male,Commerce,87.1,66.4,46.0,43.4,Medium
+STU1161,Student_162,Female,Mathematics,59.9,99.2,70.0,78.2,Medium
+STU1162,Student_163,Female,Computer Science,74.2,57.0,85.3,94.6,Medium
+STU1163,Student_164,Male,Mathematics,86.5,24.2,76.2,66.0,Medium
+STU1164,Student_165,Male,Mathematics,100.0,58.1,100.0,66.4,Low
+STU1165,Student_166,Female,Electronics,89.5,54.9,65.5,46.4,Medium
+STU1166,Student_167,Male,Electronics,100.0,53.4,38.9,36.1,Medium
+STU1167,Student_168,Male,Electronics,72.4,72.0,67.7,59.2,Medium
+STU1168,Student_169,Male,Mathematics,81.5,79.8,26.3,,Medium
+STU1169,Student_170,Female,Mechanical,89.3,67.3,56.5,24.5,Medium
+STU1170,Student_171,Female,Mathematics,45.4,52.6,91.0,76.1,Medium
+STU1171,Student_172,Male,Mechanical,99.2,75.3,70.2,77.0,Low
+STU1172,Student_173,Male,Mechanical,51.9,28.1,67.9,42.8,High
+STU1173,Student_174,Male,Electronics,92.0,42.1,94.1,64.9,Low
+STU1174,Student_175,Female,Commerce,87.6,44.1,60.7,80.0,Low
+STU1175,Student_176,Male,Computer Science,45.2,54.4,85.2,64.1,Medium
+STU1176,Student_177,Female,Electronics,46.0,64.1,67.1,36.1,Medium
+STU1177,Student_178,Male,Electronics,98.1,51.4,71.1,55.3,Low
+STU1178,Student_179,Female,Commerce,95.0,38.7,45.5,86.5,Medium
+STU1179,Student_180,Male,Computer Science,65.7,72.5,57.3,64.9,Medium
+STU1180,Student_181,Male,Mathematics,65.7,50.8,42.6,70.8,Medium
+STU1181,Student_182,Male,Mathematics,85.2,56.8,63.5,66.8,Low
+STU1182,Student_183,Female,Electronics,77.8,64.9,71.2,42.9,Medium
+STU1183,Student_184,Female,Computer Science,92.8,55.7,47.2,47.6,Medium
+STU1184,Student_185,Male,Electronics,84.7,55.8,97.8,66.8,Low
+STU1185,Student_186,Female,Mechanical,100.0,73.5,69.4,76.3,Low
+STU1186,Student_187,Female,Electronics,91.6,57.7,65.9,82.0,Low
+STU1187,Student_188,Female,Electronics,88.1,70.5,77.3,42.8,Medium
+STU1188,Student_189,Male,Mathematics,73.1,64.8,51.7,68.7,Medium
+STU1189,Student_190,Male,Mathematics,72.0,91.3,67.6,83.7,Medium
+STU1190,Student_191,Male,Mathematics,77.3,62.4,53.5,40.3,Medium
+STU1191,Student_192,Female,Mechanical,100.0,66.5,89.9,89.7,Low
+STU1192,Student_193,Female,Mathematics,72.3,74.8,48.1,92.8,Medium
+STU1193,Student_194,Female,Computer Science,81.6,56.1,66.0,100.0,Low
+STU1194,Student_195,Male,Commerce,46.6,43.5,70.3,64.6,Medium
+STU1195,Student_196,Male,Computer Science,87.5,46.5,71.3,64.7,Low
+STU1196,Student_197,Female,Computer Science,100.0,46.6,55.7,76.5,Medium
+STU1197,Student_198,Female,Mathematics,64.9,37.9,50.7,76.0,High
+STU1198,Student_199,Female,Commerce,100.0,60.7,55.9,82.5,Medium
+STU1199,Student_200,Female,Commerce,80.6,43.7,73.5,75.7,Low
+STU1200,Student_201,Female,Commerce,42.0,58.5,62.7,57.9,Medium
+STU1201,Student_202,Male,Mechanical,72.6,52.1,77.7,84.4,Medium
+STU1202,Student_203,Male,Mathematics,96.6,54.3,72.6,38.6,Medium
+STU1203,Student_204,Female,Commerce,100.0,65.0,28.6,60.1,Medium
+STU1204,Student_205,Female,Mechanical,88.1,45.2,69.0,91.3,Low
+STU1205,Student_206,Male,Electronics,99.9,66.5,100.0,35.0,Medium
+STU1206,Student_207,Male,Electronics,61.5,83.2,86.2,46.5,Medium
+STU1207,Student_208,Female,Mechanical,68.5,61.2,71.8,73.4,Medium
+STU1208,Student_209,Male,Mechanical,54.5,40.9,48.0,,Medium
+STU1209,Student_210,Male,Mathematics,69.5,43.9,72.6,42.5,Medium
+STU1210,Student_211,Male,Mathematics,88.7,50.5,76.8,51.7,Low
+STU1211,Student_212,Female,Electronics,81.0,44.3,60.9,36.4,Medium
+STU1212,Student_213,Female,Commerce,90.1,37.2,70.1,79.6,Medium
+STU1213,Student_214,Male,Electronics,64.9,57.8,89.2,54.9,Medium
+STU1214,Student_215,Female,Commerce,65.7,51.0,51.3,95.8,Medium
+STU1215,Student_216,Male,Commerce,80.9,58.4,48.1,61.6,Medium
+STU1216,Student_217,Male,Mathematics,69.6,,76.1,55.6,Medium
+STU1217,Student_218,Female,Computer Science,96.2,50.7,72.3,53.7,Low
+STU1218,Student_219,Female,Computer Science,69.2,33.7,81.5,55.1,Medium
+STU1219,Student_220,Female,Mechanical,71.1,47.8,74.1,62.2,Medium
+STU1220,Student_221,Female,Mathematics,83.9,68.9,55.9,100.0,Medium
+STU1221,Student_222,Female,Commerce,72.5,67.2,71.9,53.2,Medium
+STU1222,Student_223,Male,Computer Science,60.7,64.3,46.7,53.9,Medium
+STU1223,Student_224,Male,Commerce,62.6,43.8,61.0,61.3,Medium
+STU1224,Student_225,Male,Computer Science,,68.5,73.0,81.8,Low
+STU1225,Student_226,Male,Computer Science,59.0,72.6,59.2,31.6,High
+STU1226,Student_227,Female,Computer Science,97.6,42.5,100.0,69.1,Low
+STU1227,Student_228,Male,Mathematics,68.3,54.3,34.7,43.7,High
+STU1228,Student_229,Female,Electronics,86.6,91.4,56.2,71.1,Medium
+STU1229,Student_230,Female,Commerce,69.2,41.7,50.0,50.1,Medium
+STU1230,Student_231,Female,Mathematics,65.2,24.3,53.8,,High
+STU1231,Student_232,Male,Mathematics,81.4,79.9,54.7,67.4,Medium
+STU1232,Student_233,Female,Mathematics,92.7,75.5,43.8,67.2,Medium
+STU1233,Student_234,Male,Mathematics,74.5,46.8,77.0,48.4,Medium
+STU1234,Student_235,Male,Mathematics,77.1,53.0,56.2,47.2,Medium
+STU1235,Student_236,Female,Mechanical,89.3,33.0,67.6,33.8,Medium
+STU1236,Student_237,Male,Commerce,89.8,56.6,58.0,75.5,Medium
+STU1237,Student_238,Male,Mathematics,77.5,76.0,53.9,77.6,Medium
+STU1238,Student_239,Female,Commerce,71.8,45.2,91.8,42.4,Medium
+STU1239,Student_240,Male,Mechanical,79.2,70.8,79.8,49.2,Medium
+STU1240,Student_241,Female,Mechanical,75.3,63.3,35.1,58.7,Medium
+STU1241,Student_242,Female,Commerce,,65.4,33.4,100.0,Medium
+STU1242,Student_243,Female,Computer Science,61.3,46.3,81.7,70.9,Medium
+STU1243,Student_244,Male,Electronics,81.9,48.6,56.7,41.1,Medium
+STU1244,Student_245,Male,Computer Science,67.9,21.8,38.6,66.1,High
+STU1245,Student_246,Female,Computer Science,90.7,44.8,81.7,32.5,Medium
+STU1246,Student_247,Male,Computer Science,68.6,75.9,,74.4,Medium
+STU1247,Student_248,Female,Mathematics,68.8,38.3,69.0,93.5,Medium
+STU1248,Student_249,Female,Mechanical,84.2,41.0,78.0,93.6,Low
+STU1249,Student_250,Female,Computer Science,78.2,66.5,44.0,74.7,Medium
+STU1250,Student_251,Male,Mechanical,100.0,62.2,38.9,48.3,Medium
+STU1251,Student_252,Male,Commerce,55.2,67.4,90.3,34.0,Medium
+STU1252,Student_253,Female,Electronics,79.5,34.1,42.0,32.0,High
+STU1253,Student_254,Male,Commerce,93.8,100.0,45.4,3.9,Medium
+STU1254,Student_255,Male,Commerce,69.9,33.1,48.6,73.9,High
+STU1255,Student_256,Female,Mathematics,65.3,57.8,98.3,57.9,Medium
+STU1256,Student_257,Female,Electronics,65.8,52.1,72.9,78.2,Medium
+STU1257,Student_258,Female,Commerce,55.4,33.6,80.4,,Medium
+STU1258,Student_259,Female,Commerce,96.9,48.3,68.1,62.0,Low
+STU1259,Student_260,Male,Electronics,,55.4,55.4,62.9,Medium
+STU1260,Student_261,Female,Electronics,71.7,43.3,75.1,50.7,Medium
+STU1261,Student_262,Female,Commerce,48.3,71.9,40.1,53.1,Medium
+STU1262,Student_263,Male,Electronics,57.9,52.1,47.5,74.6,Medium
+STU1263,Student_264,Male,Commerce,98.5,30.9,76.7,56.5,Medium
+STU1264,Student_265,Female,Commerce,82.2,29.3,43.3,53.6,Medium
+STU1265,Student_266,Female,Mathematics,94.3,65.9,62.0,59.6,Low
+STU1266,Student_267,Female,Computer Science,92.6,28.2,62.7,77.7,Medium
+STU1267,Student_268,Female,Commerce,64.0,60.7,56.5,46.1,High
+STU1268,Student_269,Male,Mechanical,100.0,63.0,33.8,58.7,Medium
+STU1269,Student_270,Male,Computer Science,100.0,37.1,54.9,64.9,Medium
+STU1270,Student_271,Female,Computer Science,70.1,71.0,51.8,83.2,Medium
+STU1271,Student_272,Female,Computer Science,30.0,24.1,67.6,55.2,Medium
+STU1272,Student_273,Female,Mathematics,73.0,60.3,66.8,45.6,Medium
+STU1273,Student_274,Female,Commerce,81.3,54.3,71.0,50.3,Low
+STU1274,Student_275,Male,Mathematics,70.1,52.9,54.2,81.1,Medium
+STU1275,Student_276,Male,Commerce,74.9,33.8,,100.0,Medium
+STU1276,Student_277,Female,Mathematics,66.4,38.1,40.1,33.7,High
+STU1277,Student_278,Female,Mathematics,90.9,84.1,35.8,38.1,Medium
+STU1278,Student_279,Female,Mechanical,78.9,76.9,27.6,56.6,Medium
+STU1279,Student_280,Female,Mathematics,91.3,68.4,57.0,62.2,Medium
+STU1280,Student_281,Female,Electronics,95.1,,,75.7,Low
+STU1281,Student_282,Male,Mechanical,47.6,70.2,77.6,42.2,Medium
+STU1282,Student_283,Male,Mathematics,67.2,49.2,54.6,38.7,High
+STU1283,Student_284,Male,Computer Science,69.3,55.9,69.4,62.8,Medium
+STU1284,Student_285,Female,Electronics,100.0,28.5,78.0,54.8,Medium
+STU1285,Student_286,Male,Electronics,80.1,53.4,54.0,78.5,Medium
+STU1286,Student_287,Male,Electronics,89.4,76.3,69.8,,Low
+STU1287,Student_288,Male,Mechanical,51.7,43.1,81.0,71.1,Medium
+STU1288,Student_289,Male,Mathematics,80.0,73.4,45.2,57.9,Medium
+STU1289,Student_290,Female,Mathematics,91.7,56.6,65.4,100.0,Low
+STU1290,Student_291,Male,Computer Science,90.1,30.1,54.1,43.2,High
+STU1291,Student_292,Male,Computer Science,86.7,35.1,46.2,72.2,Medium
+STU1292,Student_293,Female,Electronics,78.2,71.5,40.4,34.6,Medium
+STU1293,Student_294,Male,Computer Science,78.9,64.9,45.9,38.5,Medium
+STU1294,Student_295,Male,Mechanical,54.3,56.8,66.0,47.9,Medium
+STU1295,Student_296,Male,Mathematics,65.4,50.1,39.2,92.6,Medium
+STU1296,Student_297,Female,Electronics,,58.8,56.2,65.3,Medium
+STU1297,Student_298,Male,Computer Science,,70.8,,48.2,Medium
+STU1298,Student_299,Female,Mechanical,87.6,81.6,72.2,67.5,Low
+STU1299,Student_300,Male,Mechanical,84.5,82.4,56.5,60.7,Medium

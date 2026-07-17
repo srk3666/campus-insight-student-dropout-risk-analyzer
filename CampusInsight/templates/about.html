@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+
+{% block title %}About | Campus Insight{% endblock %}
+{% block page_heading %}About This Project{% endblock %}
+
+{% block content %}
+
+<div class="card border-0 shadow-sm mb-4">
+    <div class="card-body">
+        <h4 class="fw-bold mb-2"><i class="bi bi-mortarboard-fill text-primary"></i> Campus Insight</h4>
+        <h6 class="text-muted mb-3">Student Dropout Risk Analyzer</h6>
+        <p>
+            Campus Insight is a machine learning-based student retention system that
+            predicts a student's dropout risk from their academic performance. It analyzes
+            attendance, internal marks, assignment scores, and engagement levels to
+            classify students into <strong>Low</strong>, <strong>Medium</strong>, or
+            <strong>High</strong> risk categories, so faculty can identify and support
+            at-risk students early.
+        </p>
+        <p class="mb-0">
+            This project was built as a college internship submission, demonstrating a
+            complete end-to-end ML web application using Python, Flask, and TensorFlow.
+        </p>
+    </div>
+</div>
+
+<div class="row g-4">
+
+    <div class="col-lg-6">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+                <h6 class="fw-bold mb-3"><i class="bi bi-bullseye text-danger"></i> Objective</h6>
+                <p class="mb-0">
+                    To help educational institutions identify students who are likely to
+                    drop out at an early stage, so faculty members can take preventive
+                    action &mdash; such as counselling, remedial classes, or engagement
+                    initiatives &mdash; before it's too late.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="col-lg-6">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+                <h6 class="fw-bold mb-3"><i class="bi bi-diagram-3-fill text-primary"></i> Modules</h6>
+                <ul class="mb-0 small">
+                    <li>Login (static credential authentication)</li>
+                    <li>Dashboard (live academic overview)</li>
+                    <li>Student Dataset (search, sort, paginate)</li>
+                    <li>Prediction (TensorFlow risk prediction)</li>
+                    <li>Analytics (Matplotlib + Seaborn charts)</li>
+                    <li>Recommendations (rule-based guidance)</li>
+                    <li>Reports (summary + model evaluation)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- Developer Information -->
+<div class="card shadow-sm mt-4">
+    <div class="card-body">
+        <h3 class="mb-4">
+            <i class="fas fa-user-graduate text-primary"></i>
+            Developer Information
+        </h3>
+
+        <div class="row align-items-center">
+            <div class="col-md-3 text-center">
+                <img src="{{ url_for('static', filename='images/ismail.jpg') }}"
+                     class="img-fluid rounded-circle shadow"
+                     style="width:180px;height:180px;object-fit:cover;"
+                     alt="Ismail Patel">
+            </div>
+
+            <div class="col-md-9">
+                <h4>Ismail Patel</h4>
+                <p class="mb-2">
+                    <strong>Education:</strong> M.Sc. Computer Science (Pursuing)
+                </p>
+
+                <p class="mb-2">
+                    <strong>Project:</strong> Campus Insight – Student Dropout Risk Analyzer
+                </p>
+
+                <p class="mb-2">
+                    <strong>Project Type:</strong> Internship Project
+                </p>
+
+                <p class="text-muted">
+                    This project was developed as part of my Data Science internship.
+                    It predicts student dropout risk using Machine Learning and provides
+                    analytics, predictions, and recommendations to help institutions
+                    identify students who may require academic support.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="col-12">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h6 class="fw-bold mb-3"><i class="bi bi-code-slash text-success"></i> Technology Stack</h6>
+                <div class="row">
+                    <div class="col-md-3">
+                        <p class="small fw-semibold mb-1">Frontend</p>
+                        <p class="small text-muted mb-0">HTML5, CSS3, JavaScript, Bootstrap 5</p>
+                    </div>
+                    <div class="col-md-3">
+                        <p class="small fw-semibold mb-1">Backend</p>
+                        <p class="small text-muted mb-0">Python, Flask</p>
+                    </div>
+                    <div class="col-md-3">
+                        <p class="small fw-semibold mb-1">Machine Learning</p>
+                        <p class="small text-muted mb-0">NumPy, Pandas, TensorFlow, Scikit-learn, Pickle</p>
+                    </div>
+                    <div class="col-md-3">
+                        <p class="small fw-semibold mb-1">Visualization</p>
+                        <p class="small text-muted mb-0">Matplotlib, Seaborn</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body text-center">
+                <h6 class="fw-bold mb-3 text-start"><i class="bi bi-diagram-2-fill text-info"></i> System Architecture</h6>
+                <img src="{{ url_for('static', filename='architecture_diagram.svg') }}" class="img-fluid" alt="Campus Insight Architecture Diagram" style="max-width: 680px;">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h6 class="fw-bold mb-3"><i class="bi bi-mortarboard text-warning"></i> Academic Note</h6>
+                <p class="small text-muted mb-0">
+                    Developed as a B.Sc./M.Sc. Computer Science internship project.
+                    The dataset used here is synthetically generated for demonstration
+                    purposes; the same pipeline works with any real student academic
+                    dataset that follows the same column structure.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block title %}{{ student.Name }} | Campus Insight{% endblock %}
+{% block page_heading %}Student Profile{% endblock %}
+
+{% block content %}
+
+<a href="{{ url_for('students') }}" class="btn btn-sm btn-outline-secondary mb-3">
+    <i class="bi bi-arrow-left"></i> Back to Students
+</a>
+
+<div class="row g-4">
+
+    <!-- ================= Profile Card ================= -->
+    <div class="col-lg-4">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-body text-center">
+                <div class="profile-avatar mx-auto mb-3">
+                    {{ student.Name[0] }}
+                </div>
+                <h5 class="fw-bold mb-0">{{ student.Name }}</h5>
+                <p class="text-muted mb-2">{{ student.Student_ID }}</p>
+
+                {% if student.Risk_Level == 'High' %}
+                    <span class="badge bg-danger">High Risk</span>
+                {% elif student.Risk_Level == 'Medium' %}
+                    <span class="badge bg-warning text-dark">Medium Risk</span>
+                {% else %}
+                    <span class="badge bg-success">Low Risk</span>
+                {% endif %}
+
+                <hr>
+                <div class="text-start small">
+                    <p class="mb-1"><i class="bi bi-person"></i> <strong>Gender:</strong> {{ student.Gender }}</p>
+                    <p class="mb-0"><i class="bi bi-building"></i> <strong>Department:</strong> {{ student.Department }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= Comparison vs Class Average ================= -->
+    <div class="col-lg-8">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+                <h6 class="fw-bold mb-3"><i class="bi bi-bar-chart-fill text-primary"></i> Performance vs. Class Average</h6>
+
+                {% set metrics = [
+                    ("Attendance", student.Attendance, class_avg.Attendance, "%"),
+                    ("Internal Marks", student.Internal_Marks, class_avg.Internal_Marks, ""),
+                    ("Assignment Score", student.Assignment_Score, class_avg.Assignment_Score, ""),
+                    ("Engagement Score", student.Engagement_Score, class_avg.Engagement_Score, "")
+                ] %}
+
+                {% for label, value, avg, suffix in metrics %}
+                <div class="mb-3">
+                    <div class="d-flex justify-content-between small mb-1">
+                        <span class="fw-semibold">{{ label }}</span>
+                        <span class="text-muted">
+                            This student: <strong>{{ value | round(1) }}{{ suffix }}</strong>
+                            &middot; Class avg: {{ avg }}{{ suffix }}
+                        </span>
+                    </div>
+                    <div class="progress" style="height: 10px;">
+                        <div class="progress-bar {% if value >= avg %}bg-success{% else %}bg-danger{% endif %}"
+                             style="width: {{ value }}%;"></div>
+                        <!-- Marker for class average -->
+                    </div>
+                </div>
+                {% endfor %}
+
+                <p class="small text-muted mb-0 mt-2">
+                    <i class="bi bi-info-circle"></i> Green bars mean this student is at or above the class average; red means below.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= Live Model Prediction ================= -->
+    {% if result %}
+    <div class="col-12">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h6 class="fw-bold mb-3"><i class="bi bi-cpu-fill text-primary"></i> Live TensorFlow Prediction</h6>
+
+                <div class="row align-items-center">
+                    <div class="col-md-4 text-center mb-3 mb-md-0">
+                        {% if result.risk_level == 'High' %}
+                            <div class="alert alert-danger mb-0">
+                                <i class="bi bi-exclamation-triangle-fill fs-3 d-block mb-1"></i>
+                                <strong>High Risk</strong><br>
+                                <span class="small">{{ result.risk_percentage }}% confidence</span>
+                            </div>
+                        {% elif result.risk_level == 'Medium' %}
+                            <div class="alert alert-warning mb-0">
+                                <i class="bi bi-exclamation-circle-fill fs-3 d-block mb-1"></i>
+                                <strong>Medium Risk</strong><br>
+                                <span class="small">{{ result.risk_percentage }}% confidence</span>
+                            </div>
+                        {% else %}
+                            <div class="alert alert-success mb-0">
+                                <i class="bi bi-check-circle-fill fs-3 d-block mb-1"></i>
+                                <strong>Low Risk</strong><br>
+                                <span class="small">{{ result.risk_percentage }}% confidence</span>
+                            </div>
+                        {% endif %}
+                    </div>
+                    <div class="col-md-8">
+                        <h6 class="small fw-bold"><i class="bi bi-lightbulb-fill text-warning"></i> Recommendations</h6>
+                        <ul class="small mb-0">
+                            {% for tip in result.recommendations %}
+                                <li>{{ tip }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+</div>
+
+{% endblock %}

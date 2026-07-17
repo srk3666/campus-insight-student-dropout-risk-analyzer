@@ -1,0 +1,160 @@
+{% extends "base.html" %}
+
+{% block title %}Analytics | Campus Insight{% endblock %}
+{% block page_heading %}Analytics{% endblock %}
+
+{% block content %}
+
+<h4 class="fw-bold mb-4">Academic & Risk Analytics</h4>
+
+<div class="row g-4">
+
+    <div class="col-md-6 col-xl-4">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-bar-chart-line text-primary"></i> Attendance Distribution
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/attendance_distribution.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Attendance Distribution">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-xl-4">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-bar-chart-line text-info"></i> Marks Distribution
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/marks_distribution.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Marks Distribution">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-xl-4">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-bar-chart-line text-warning"></i> Assignment Distribution
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/assignment_distribution.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Assignment Distribution">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-xl-6">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-scatter-chart text-success"></i> Student Performance
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/student_performance.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Student Performance">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-xl-6">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-pie-chart-fill text-danger"></i> Risk Distribution
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/risk_distribution.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Risk Distribution">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<hr class="my-5">
+
+<h4 class="fw-bold mb-4">Seaborn Analytics</h4>
+
+<div class="row g-4">
+
+    <div class="col-md-6 col-xl-4">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-grid-3x3-gap-fill text-primary"></i> Heatmap
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/seaborn_heatmap.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Heatmap">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-xl-4">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-grid-3x3-gap-fill text-info"></i> Correlation Matrix
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/seaborn_correlation.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Correlation Matrix">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-xl-4">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-bar-chart-fill text-warning"></i> Histogram
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/seaborn_histogram.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Histogram">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-xl-4">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-diagram-3-fill text-success"></i> Count Plot
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/seaborn_countplot.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Count Plot">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-xl-4">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-box-fill text-danger"></i> Box Plot
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/seaborn_boxplot.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Box Plot">
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="card border-0 shadow-sm chart-card h-100">
+            <div class="card-header bg-white fw-semibold">
+                <i class="bi bi-share-fill text-secondary"></i> Pair Plot
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('static', filename='charts/seaborn_pairplot.png') }}?v={{ cache_bust }}"
+                     class="img-fluid rounded" alt="Pair Plot" style="max-height: 600px;">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="alert alert-secondary mt-4">
+    <i class="bi bi-info-circle"></i>
+    All charts above (Matplotlib and Seaborn) are generated fresh from
+    <code>student_data.csv</code> every time this page loads.
+</div>
+
+{% endblock %}

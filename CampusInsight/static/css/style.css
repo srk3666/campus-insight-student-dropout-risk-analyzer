@@ -1,0 +1,233 @@
+/* ==========================================================
+   Campus Insight - Custom Stylesheet
+   ========================================================== */
+
+/* ---------- Login Page ---------- */
+.login-body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    border: none;
+    border-radius: 16px;
+    background-color: #ffffff;
+}
+
+.login-icon {
+    font-size: 3rem;
+    color: #4e73df;
+}
+
+/* Smooth fade-in animation for the login card */
+.login-card {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+    background-color: #4e73df;
+    border-color: #4e73df;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+    background-color: #375ad3;
+    transform: translateY(-1px);
+}
+
+/* ==========================================================
+   App Layout: Sidebar + Top Navbar (Dashboard and inner pages)
+   ========================================================== */
+
+.app-body {
+    background-color: #f4f6f9;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 240px;
+    height: 100vh;
+    background: linear-gradient(180deg, #224abe 0%, #1a3a99 100%);
+    color: #ffffff;
+    overflow-y: auto;
+    z-index: 1000;
+    transition: transform 0.3s ease-in-out;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+}
+
+.sidebar-menu li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease-in-out, padding-left 0.2s ease-in-out;
+}
+
+.sidebar-menu li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding-left: 26px;
+    color: #ffffff;
+}
+
+.sidebar-menu li.active a {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    border-left: 4px solid #ffffff;
+}
+
+/* ---------- Main content area ---------- */
+.main-content {
+    margin-left: 240px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    position: sticky;
+    top: 0;
+    z-index: 900;
+}
+
+.content-inner {
+    flex: 1;
+}
+
+/* ---------- Stat cards ---------- */
+.stat-card {
+    border-radius: 14px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.stat-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+/* ---------- Responsive sidebar (mobile) ---------- */
+@media (max-width: 991.98px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+    .sidebar.show {
+        transform: translateX(0);
+    }
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+/* ---------- Students page ---------- */
+.search-box {
+    max-width: 320px;
+}
+
+.sortable:hover {
+    background-color: #eef1f8;
+}
+
+/* ---------- Analytics page ---------- */
+.chart-card {
+    border-radius: 14px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.chart-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.chart-card img {
+    max-height: 320px;
+}
+
+/* ---------- Recommendations page ---------- */
+.rec-card {
+    border-radius: 14px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.rec-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+}
+
+/* ---------- Student detail page ---------- */
+.profile-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ---------- Upload page ---------- */
+.upload-dropzone {
+    border: 2px dashed #c3cfe2;
+    border-radius: 14px;
+    padding: 40px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.upload-dropzone:hover,
+.upload-dropzone.dragging {
+    border-color: #4e73df;
+    background-color: #f4f7ff;
+}
+.developer-card{
+    background:#fff;
+    border-radius:12px;
+    padding:25px;
+    margin-top:30px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}

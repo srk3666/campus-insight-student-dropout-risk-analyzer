@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block title %}Upload Dataset | Campus Insight{% endblock %}
+{% block page_heading %}Upload Student Dataset{% endblock %}
+
+{% block content %}
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h6 class="fw-bold mb-3"><i class="bi bi-cloud-upload-fill text-primary"></i> Upload a New CSV</h6>
+                <p class="text-muted small">
+                    Replace the current dataset with your own. The dashboard, student table,
+                    analytics, and recommendations will all update automatically.
+                </p>
+
+                <form method="POST" action="{{ url_for('upload') }}" enctype="multipart/form-data">
+                    <div class="upload-dropzone mb-3" id="dropzone">
+                        <i class="bi bi-file-earmark-arrow-up fs-1 text-primary"></i>
+                        <p class="mb-1 fw-semibold">Click to choose a CSV file</p>
+                        <p class="small text-muted mb-0" id="fileNameDisplay">No file selected</p>
+                        <input type="file" name="dataset_file" accept=".csv" id="fileInput" class="d-none" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="bi bi-upload"></i> Upload & Replace Dataset
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+                <h6 class="fw-bold mb-3"><i class="bi bi-list-check text-success"></i> Required Columns</h6>
+                <ul class="small mb-3">
+                    <li><code>Student_ID</code></li>
+                    <li><code>Name</code></li>
+                    <li><code>Gender</code></li>
+                    <li><code>Department</code></li>
+                    <li><code>Attendance</code> (0-100)</li>
+                    <li><code>Internal_Marks</code> (0-100)</li>
+                    <li><code>Assignment_Score</code> (0-100)</li>
+                    <li><code>Engagement_Score</code> (0-100)</li>
+                </ul>
+                <p class="small text-muted">
+                    <code>Risk_Level</code> is optional &mdash; if it's missing, Campus Insight
+                    will generate it automatically using simple threshold rules.
+                </p>
+                <a href="{{ url_for('static', filename='sample_template.csv') }}" class="btn btn-outline-secondary btn-sm w-100" download>
+                    <i class="bi bi-download"></i> Download Sample Template
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    const dropzone = document.getElementById("dropzone");
+    const fileInput = document.getElementById("fileInput");
+    const fileNameDisplay = document.getElementById("fileNameDisplay");
+
+    dropzone.addEventListener("click", () => fileInput.click());
+
+    fileInput.addEventListener("change", () => {
+        fileNameDisplay.textContent = fileInput.files.length
+            ? fileInput.files[0].name
+            : "No file selected";
+    });
+
+    // Basic drag-and-drop support
+    ["dragover", "dragleave", "drop"].forEach(evt => {
+        dropzone.addEventListener(evt, (e) => e.preventDefault());
+    });
+    dropzone.addEventListener("dragover", () => dropzone.classList.add("dragging"));
+    dropzone.addEventListener("dragleave", () => dropzone.classList.remove("dragging"));
+    dropzone.addEventListener("drop", (e) => {
+        dropzone.classList.remove("dragging");
+        if (e.dataTransfer.files.length) {
+            fileInput.files = e.dataTransfer.files;
+            fileNameDisplay.textContent = e.dataTransfer.files[0].name;
+        }
+    });
+</script>
+{% endblock %}

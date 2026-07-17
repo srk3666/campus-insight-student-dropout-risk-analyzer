@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+
+{% block title %}Recommendations | Campus Insight{% endblock %}
+{% block page_heading %}Recommendations{% endblock %}
+
+{% block content %}
+
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm text-center py-3">
+            <span class="text-danger fw-bold fs-4">{{ summary.high }}</span>
+            <span class="text-muted small">High Risk Students</span>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm text-center py-3">
+            <span class="text-warning fw-bold fs-4">{{ summary.medium }}</span>
+            <span class="text-muted small">Medium Risk Students</span>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm text-center py-3">
+            <span class="text-success fw-bold fs-4">{{ summary.low }}</span>
+            <span class="text-muted small">Low Risk Students</span>
+        </div>
+    </div>
+</div>
+
+<div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+    <!-- Risk filter buttons -->
+    <div class="btn-group" role="group" id="riskFilterGroup">
+        <button type="button" class="btn btn-outline-secondary active" data-filter="all">All</button>
+        <button type="button" class="btn btn-outline-danger" data-filter="High">High</button>
+        <button type="button" class="btn btn-outline-warning" data-filter="Medium">Medium</button>
+        <button type="button" class="btn btn-outline-success" data-filter="Low">Low</button>
+    </div>
+
+    <!-- Search box -->
+    <div class="input-group search-box">
+        <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+        <input type="text" id="recSearch" class="form-control" placeholder="Search by name or ID...">
+    </div>
+</div>
+
+<div id="recommendationList" class="row g-3">
+    {% for r in records %}
+    <div class="col-md-6 col-xl-4 rec-item" data-risk="{{ r.Risk_Level }}">
+        <div class="card border-0 shadow-sm h-100 rec-card">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                    <div>
+                        <h6 class="fw-bold mb-0">{{ r.Name }}</h6>
+                        <small class="text-muted">{{ r.Student_ID }} &middot; {{ r.Department }}</small>
+                    </div>
+                    {% if r.Risk_Level == 'High' %}
+                        <span class="badge bg-danger">High</span>
+                    {% elif r.Risk_Level == 'Medium' %}
+                        <span class="badge bg-warning text-dark">Medium</span>
+                    {% else %}
+                        <span class="badge bg-success">Low</span>
+                    {% endif %}
+                </div>
+
+                <div class="small text-muted mb-2">
+                    Attendance: {{ r.Attendance }}% &middot; Marks: {{ r.Internal_Marks }} &middot;
+                    Assignment: {{ r.Assignment_Score }} &middot; Engagement: {{ r.Engagement_Score }}
+                </div>
+
+                <ul class="small mb-0 ps-3">
+                    {% for tip in r.Recommendations %}
+                        <li>{{ tip }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<!-- Pagination -->
+<div class="d-flex flex-wrap justify-content-between align-items-center mt-4">
+    <span class="text-muted small" id="recPaginationInfo">Showing 0-0 of 0</span>
+    <nav>
+        <ul class="pagination pagination-sm mb-0" id="recPaginationControls"></ul>
+    </nav>
+</div>
+
+<div id="recNoResults" class="alert alert-secondary text-center d-none mt-3">
+    No students match the selected filter/search.
+</div>
+
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/recommendations.js') }}"></script>
+{% endblock %}
